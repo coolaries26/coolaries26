@@ -20,7 +20,7 @@ jobs:
       - name: Generate streak stats
         uses: coolaries26/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.coolaries26 }}&theme=transparent&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=transparent&disable_animations=true
           path: profile/streak.svg
 
       - name: Commit streak stats
