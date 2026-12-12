@@ -1,3 +1,5 @@
+# This workflow will generate a sticker to show github repo uses
+# add <img src="./profile/streak.svg" alt="GitHub Streak"> to your README.md where you want the image to appear.
 name: Update streak stats
 
 on:
